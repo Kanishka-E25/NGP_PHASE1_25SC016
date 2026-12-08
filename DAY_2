@@ -1,3 +1,4 @@
+//1.By using sequence character
 class Main{
     public static void main(String args[]){
         System.out.println("NGP \"CS\" batch");
