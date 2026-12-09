@@ -118,7 +118,7 @@ public class Main{
         
     }
 }
-//11
+//11 Electricity bill
 1 to 100- Rs. 10/unit
 100 to 200-Rs. 15/unit
 200 to 300-Rs. 20/unit
