@@ -106,3 +106,141 @@ public class Main{
         System.out.print(arr[i]+" ");
         }
     }
+//2.Printing the sum of array elements
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        int sum=0;
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        sum+=arr[i];
+        System.out.println("Sum of Elements:"+sum);
+        
+        }
+    }
+//3.Number of odd and even elements in an array
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        int sum=0,odd=0,even=0;
+        for(int i=0;i<n;i++){
+        arr[i]=sc.nextInt();
+        if(arr[i]%2==0)
+        even++;
+        else
+        odd++;
+        
+        }
+        System.out.println("Odd:"+odd);
+        System.out.println("Even:"+even);
+        
+    }
+}
+//4.Swapping of two numbers using xor operator
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        a=a^b;
+        b=a^b;
+        a=a^b;
+        System.out.println("After swapping:"+"a="+a+",b="+b);
+    }
+}
+//5.Reversing the array elements
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+            arr[i]=sc.nextInt();
+        for(int j=n-1;j>=0;j--)
+        System.out.print(arr[j]+" ");     
+       
+    }
+}
+//6.Average of even numbers that is divisible by 3
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        float sum=0;
+        int count=0;
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+            if(arr[i]%2==0&&arr[i]%3==0){
+            sum+=arr[i];
+            count++;}
+        }
+            float avg=sum/count;
+            System.out.printf("Average:%.2f",avg);
+        
+       
+    }
+}
+//7.Storing the reverse of the array in the same array
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[]=new int[n];
+        int s=0;
+        int e=n-1;
+        for(int i=0;i<n;i++)
+            arr[i]=sc.nextInt();
+        while(s<e){
+            int temp=arr[s];
+            arr[s]=arr[e];
+            arr[e]=temp;
+            s++;
+            e--;
+            
+        }
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i]+" "); 
+        
+       
+    }
+}
+//8. Searching of elements in an array
+import java.util.*;
+public class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int flag=0;
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+            arr[i]=sc.nextInt();
+        int key=sc.nextInt();
+        for(int i=0;i<n;i++)
+        {
+            if(arr[i]==key){
+                flag=1;
+                break;
+            }
+            
+            
+        }
+        if(flag==1)
+            System.out.println("Found");
+        else
+        System.out.println("Not Found");
+        
+        
+       
+    }
+}
