@@ -213,6 +213,27 @@ public class Main
 		System.out.print(sb);
 	}
 }
+//15.Reversing each word 
+import java.util.*;
 
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String rev = "";
+
+        for(char ch : s.toCharArray()) {
+            if(ch == ' ') {
+                System.out.print(rev + " ");
+                rev = "";
+            }
+            else {
+                rev = ch + rev;
+            }
+        }
+
+        System.out.print(rev);
+    }
+}
 
 
