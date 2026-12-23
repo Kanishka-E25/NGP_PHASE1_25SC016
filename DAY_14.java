@@ -155,3 +155,22 @@ public class Main {
         System.out.println(product(n));
     }
 }
+//9. Power of two numbers
+import java.util.*;
+public class Main{
+    public static int ptwo(int n,int m){
+      
+        if(m==0)
+        return 1;
+        return n*ptwo(n,m-1);
+        
+        
+    }
+    public static void main(String args[]){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int m=sc.nextInt();
+       System.out.println(ptwo(n,m)); 
+    }
+}
+
