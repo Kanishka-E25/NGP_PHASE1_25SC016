@@ -35,3 +35,86 @@ public class Main
     }
 }
 //3. Sum of n natural numbers using recursion
+import java.util.*;
+
+public class Main {
+    static int sum(int n) {
+        if(n == 0)
+            return 0;
+
+        return n + sum(n - 1);
+    }
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+        int s = sum(n);
+
+        System.out.println(s);
+    }
+}
+//4. Factorial of given number
+mport java.util.*;
+
+public class Main {
+    static int fact(int n) {
+        if(n == 0||n==1)
+            return 1;
+
+        return n * fact(n-1);
+    }
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+        int s = fact(n);
+
+        System.out.println(s);
+    }
+}
+//5.Fibbonaci of a particular value
+import java.util.*;
+
+public class Main {
+    static int fib(int n) {
+        if(n == 0||n==1)
+            return n;
+
+        return fib(n-1) + fib(n-2);
+    }
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+    
+
+        System.out.println(fib(n));
+    }
+}
+//6. For printing Fibonnaci series for n terms
+import java.util.*;
+
+public class Main {
+    static int fib(int n) {
+        if(n == 0||n==1)
+            return n;
+
+        return fib(n-1) + fib(n-2);
+    }
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+
+        int n = sc.nextInt();
+
+    
+        for(int i=0;i<=n;i++)
+        System.out.print(fib(i)+" ");
+    }
+}
