@@ -24,10 +24,7 @@ public class Main
 		for(i=0;i<n;i++)
 		obj.add(sc.nextInt());
 	
-	    System.out.println(obj);
-	    
-	}
-}
+	    System.out.println(obj);}}
 //3.Bounded type
 import java.util.*;
 public class Main
