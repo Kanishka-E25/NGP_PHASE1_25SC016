@@ -476,3 +476,81 @@ System.out.println("Removing First element:"+s.pollFirst());
 System.out.println("Removing last element:"+s.pollLast());
 }
 }
+//Deque
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Deque<Integer> dq = new ArrayDeque<>();
+
+        // Adding elements
+        dq.add(10);
+        dq.add(20);
+        dq.add(30);
+        System.out.println("Deque: " + dq);
+
+        // Add at first
+        dq.addFirst(5);
+        System.out.println("Add First: " + dq);
+
+        // Add at last
+        dq.addLast(40);
+        System.out.println("Add Last: " + dq);
+
+        // Offer methods
+        dq.offer(50);
+        dq.offerFirst(1);
+        dq.offerLast(60);
+        System.out.println("After Offer: " + dq);
+
+        // Get first and last
+        System.out.println("Get First: " + dq.getFirst());
+        System.out.println("Get Last: " + dq.getLast());
+
+        // Peek methods
+        System.out.println("Peek: " + dq.peek());
+        System.out.println("Peek First: " + dq.peekFirst());
+        System.out.println("Peek Last: " + dq.peekLast());
+
+        // Remove methods
+        dq.remove();
+        System.out.println("Remove: " + dq);
+
+        dq.removeFirst();
+        System.out.println("Remove First: " + dq);
+
+        dq.removeLast();
+        System.out.println("Remove Last: " + dq);
+
+        // Poll methods
+        dq.poll();
+        System.out.println("Poll: " + dq);
+
+        dq.pollFirst();
+        System.out.println("Poll First: " + dq);
+
+        dq.pollLast();
+        System.out.println("Poll Last: " + dq);
+
+        // Other methods
+        System.out.println("Contains 20: " + dq.contains(20));
+        System.out.println("Size: " + dq.size());
+        System.out.println("Is Empty: " + dq.isEmpty());
+
+        // Remove specific element
+        dq.remove(20);
+        System.out.println("After Remove 20: " + dq);
+
+        // Iterate
+        System.out.println("Elements:");
+        for (int x : dq) {
+            System.out.println(x);
+        }
+
+        // Clear
+        dq.clear();
+        System.out.println("After Clear: " + dq);
+    }
+}
