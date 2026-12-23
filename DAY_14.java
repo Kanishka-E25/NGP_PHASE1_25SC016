@@ -118,3 +118,40 @@ public class Main {
         System.out.print(fib(i)+" ");
     }
 }
+//7. Interview question
+import java.util.*;
+
+public class Main {
+    static void fun(int n) {
+        if(n == 0)
+        return ;
+    fun(n-1);
+    fun(n-1);
+    System.out.print("*");
+           
+    }
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+
+       fun(3);
+    }
+}
+//8. Product of digits using recursion
+import java.util.*;
+
+public class Main {
+    static int product(int n) {
+       if(n==0)
+       return 1;
+       return (n%10)*product(n/10);
+  
+           
+    }
+
+    public static void main(String args[]) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.println(product(n));
+    }
+}
