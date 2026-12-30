@@ -123,4 +123,77 @@ public class Main
 
 	}
 }
+//4.Queue using array
+import java.util.*;
+class Queue{
+  int rear,front;
+  int arr[];
+  int n;
+  Queue(int size){
+    this.n=size;
+    arr=new int[size];
+    this.rear=-1;
+    this.front=0;
+  }
+  void Enqueue(int d){
+    if(rear==n-1){
+      System.out.println("Queue is Full");
+      return;}
+    arr[++rear]=d;
+    System.out.println(arr[rear]+" ");
+    }
+ void Dequeue(){
+    if(front>rear)
+    {
+      System.out.println("Queue is Empty");
+      return;
+    }
+    System.out.println(arr[front++]);
+  }
+   void display(){
+    if(front>rear)
+    {
+      System.out.println("Queue is Empty");
+      return;
+    }
+    for(int i=front;i<=rear;i++){
+      System.out.print(arr[i]+" ");
+      System.out.println();      
+    }
+  
+  
+  }
+  
+}
+public class Main
+{
+  
+	public static void main(String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int n=sc.nextInt();
+	Queue q=new Queue(n);
+	while(true){
+	  System.out.println("\n1.Enqueue\n2.Dequeue\n3.Display\n4.Exit");
+	  System.out.println("Enter your choice:");
+	  int choice=sc.nextInt();
+	  switch(choice){
+	    case 1:
+	      System.out.println("Enter an element:");
+	      int element=sc.nextInt();
+	      q.Enqueue(element);
+	      break;
+	     case 2:
+	       q.Dequeue();
+	       break;
+	     case 3:
+	       q.display();
+	       break;
+	     case 4:
+	       return;
+	      
+	  }
+	}
+	
+}
+}
 
