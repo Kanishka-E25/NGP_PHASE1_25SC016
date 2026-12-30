@@ -196,4 +196,83 @@ public class Main
 	
 }
 }
+//5.Queue using Linked List
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int d) {
+        data = d;
+        next = null;
+    }
+}
+
+class Queue {
+    Node front, rear;
+
+    void enqueue(int d) {
+        Node n = new Node(d);
+
+        if (front == null) {
+            front = rear = n;
+        } else {
+            rear.next = n;
+            rear = n;
+        }
+
+        System.out.println(d);
+    }
+
+    void dequeue() {
+        if (front == null) {
+            System.out.println("Queue is Empty");
+        } else {
+            System.out.println(front.data);
+            front = front.next;
+
+            if (front == null)
+                rear = null;
+        }
+    }
+
+    void display() {
+        Node temp = front;
+
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+        System.out.println();
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Queue q = new Queue();
+
+        while (true) {
+            int ch = sc.nextInt();
+
+            switch (ch) {
+                case 1:
+                    q.enqueue(sc.nextInt());
+                    break;
+
+                case 2:
+                    q.dequeue();
+                    break;
+
+                case 3:
+                    q.display();
+                    break;
+
+                case 4:
+                    return;
+            }
+        }
+    }
+}
 
