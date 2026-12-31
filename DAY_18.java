@@ -43,7 +43,6 @@ class Stack{
   }
   
 }
-//2.Stack using Linkedlist
 public class Main
 {
   
@@ -77,6 +76,91 @@ int choice=sc.nextInt();
 	  }
 	}
 	}
+}
+//2.Stack using Linked list 
+import java.util.*;
+class Node {
+int data;
+Node next;
+Node(int d) {
+this.data = d;
+this.next = null;
+}
+}
+class stack {
+private Node top;
+stack() {
+this.top = null;
+}
+void push(int d) {
+Node n = new Node(d);
+n.next = top;
+top = n;
+System.out.println(top.data);
+}
+void pop() {
+if(top==null) {
+System.out.println("Stack Underflow");
+return;
+}
+System.out.println(top.data);
+top = top.next;
+}
+void peek() {
+if(top==null) {
+System.out.println("Stack Underflow");
+return;
+}
+System.out.println(top.data);
+}
+void display() {
+if(top==null) {
+System.out.print("Stack Underflow");
+return;
+}
+Node temp = top;
+while(temp!=null) {
+System.out.print(temp.data + " ");
+temp = temp.next;
+}
+System.out.println();
+}
+}
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+stack s = new stack();
+while(true) {
+System.out.println("1.PUSH");
+System.out.println("2.POP");
+System.out.println("3.PEEK");
+System.out.println("4.DISPLAY");
+System.out.println("5.EXIT");
+System.out.println("Enter The Choice: ");
+int c = sc.nextInt();
+switch(c) {
+case 1:
+System.out.println("Enter The Element: ");
+int d = sc.nextInt();
+s.push(d);
+break;
+case 2:
+s.pop();
+break;
+case 3:
+s.peek();
+break;
+case 4:
+s.display();
+break;
+case 5:
+return;
+default:
+System.out.println("Invalid Choice");
+}
+}
+}
 }
 //3.Balancing the symbols using stack
 import java.util.*;
